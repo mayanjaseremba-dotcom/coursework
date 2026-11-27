@@ -1,0 +1,25 @@
+
+        h3 {
+            background-color: rgb(255, 0, 0);
+            font-size: medium;
+            color: white
+        }
+        p{
+            font-size: 25;
+            border: 5px;
+
+        }
+        caption{
+            color: blue;
+        }
+        h4{
+            color: blueviolet; 
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+        }
+        h2{
+            text-shadow: 5pc;
+            color: blueviolet;
+            font-size: larger;
+        }
+    
